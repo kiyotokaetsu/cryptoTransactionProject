@@ -1,0 +1,247 @@
+/* Remember that coding isnt the issue
+Its problem solving and critical thinking*/
+
+
+
+:root {
+    --primary-color: #E2E800;
+    --background-color: #141414;
+    --secondary-color: #363636;
+    --label-color: #979797;
+    --border-color: #d6d6d6;
+    --font-size: 1em;
+}
+
+/* By default every browser has its own default margin and padding for body
+Setting both to 0 to have a clean slate */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    font-size: 16px;
+}
+
+/* This is container for the entire app 
+Manages main sections, header, main content, and button area 
+
+Position fixed, top 50, left 50, transform work together for the window to be in the 
+dead center */
+
+.window { 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: fixed;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+   width: 90vw;
+   max-width: 600px;
+   min-height: 400px;
+
+
+
+    border: 2px solid var(--border-color); 
+    background-color: var(--secondary-color);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* This was created to group the logo and select bar side by side 
+Display flex forces its children to be in a row */
+
+.select-wrapper { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 5px;
+    width: 400px;
+    margin: 0 auto;
+    margin-left: -20px;
+}
+
+#btc-logo {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+/* 
+ Changed to select wrapper because too generic.
+
+ Select wrapper tells a developer exactly what this div is doing
+
+ Wrapper is a common term in web development to describe a 
+ div that wraps around other elements to group them together for styling or layout purposes
+
+ Think of it like a cardboard box.
+ You put specific items in a box.
+ You dont care about the box itself, you care about whats organized inside the box
+ You move and style the box to keep the items together
+
+
+.header-content { 
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; <----- 
+    width: 100%;
+    padding: 0 10px;
+} */
+
+
+/* Styles for the select dropdown 
+
+Had to make it more specific to the select since I 
+added a new select for recurring buy options */
+
+
+.select-wrapper select {
+    flex-shrink: 0; 
+    box-sizing: border-box;
+    padding: 5px;
+    font-size: x-large;
+    text-align: center;
+    text-align-last: center;
+    font-family: 'tomorrow', sans-serif;
+    appearance: none;
+    border-radius: 5px;
+
+    padding-left: 10px;
+    padding-right: 20px;
+}
+
+/* this is the new select for recurring buy options */
+
+#frequency-option { 
+    font-size: small;
+    font-family: 'Tomorrow', sans-serif;
+    padding: 10px;
+    appearance: none;
+    border-radius: 5px;
+    width: auto;
+    height: 50px;
+}
+
+
+/* Holds primary cotent in my footer */
+
+.footer {
+    width : 100%;
+}
+
+.buyNow { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-buy-now { 
+    background-color: var(--primary-color);
+    height: 50px;
+    width: 250px;
+    font-size: x-large;
+    border-radius: 5px;
+}
+
+.btn-help-me {
+    height: 50px;
+    width: 100px;
+    font-size: small;
+}
+
+
+/* CONVERSION AREA */
+
+.conversion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--label-color);
+    font-family: 'Tomorrow', sans-serif;
+    margin: 0 auto;
+    width: 100%;
+
+    margin-top: -130px;
+}
+
+label {
+    appearance: none;
+    font-size: large;
+    padding: 10px;
+}
+
+input {
+    appearance: none;
+    font-size: 2em;
+    padding: 5px;
+    text-align: center;
+    border-color: var(--secondary-color);
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: white;
+}
+
+input#usd-input {
+    width: 200px;
+    box-sizing: border-box;
+}
+
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* .currency-symbol {
+    font-size: x-large;
+    margin-right: 20000px;
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+} */
+#crypto-display {
+    margin-top: 1px;
+    font-size: medium;
+    color: var(--primary-color);
+}
+
+#wallet {
+    display: flex;
+    align-items: baseline;
+    justify-content: baseline;
+    font-size: medium;
+    font-family: 'Tomorrow', sans-serif;
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    top: auto;
+    left: auto;
+}
+
+.header-top-row { 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.conversion{
+    margin-top: -100px;
+    font-size: x-large;
+}
+
+.btn-help-me {
+   margin-right: -550px;
+}
+
